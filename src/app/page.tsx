@@ -84,7 +84,6 @@ const steps = [
 
 const work = [
   { img: "/images/gallery/ramm.jpg", alt: "RAMM flex fence paddock with horses and run-in shed", cap: "Flex-rail paddock & run-in shed" },
-  { img: "/images/gallery/IMG_5335.jpeg", alt: "White vinyl rail fence paddock with horses in shade", cap: "Vinyl rail paddock" },
   { img: "/images/gallery/rail-fence-pasture-01.jpeg", alt: "Dirt lane lined with rail fence on both sides", cap: "Rail fence, both sides of the drive" },
   { img: "/images/gallery/IMG_4933.jpeg", alt: "Black wood rail fence and gate with barn in background", cap: "Rail fence & gate at the barn" },
   { img: "/images/gallery/rail-wire-fence-road-02.jpeg", alt: "Wood rail and wire fence built around a mature tree", cap: "Rail & wire, worked around the tree" },
