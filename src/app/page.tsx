@@ -72,9 +72,10 @@ const reasons = [
 const work = [
   { img: "/images/gallery/ramm.jpg", alt: "RAMM flex fence paddock with horses and run-in shed", cap: "Flex-rail paddock & run-in shed" },
   { img: "/images/gallery/IMG_5335.jpeg", alt: "White vinyl rail fence paddock with horses in shade", cap: "Vinyl rail paddock" },
-  { img: "/images/gallery/rail-wire-fence-tree-03.jpeg", alt: "Wood rail and wire fence built around a mature tree", cap: "Rail & wire, worked around the tree" },
+  { img: "/images/gallery/rail-wire-fence-road-02.jpeg", alt: "Wood rail and wire fence built around a mature tree", cap: "Rail & wire, worked around the tree" },
   { img: "/images/gallery/IMG_4967.jpeg", alt: "Lighted arena with white vinyl rail fence at night", cap: "Vinyl rail arena" },
-  { img: "/images/gallery/run-in-shed-exterior-05.jpeg", alt: "Finished run-in shed exterior", cap: "Run-in sheds, too" },
+  { img: "/images/gallery/rail-wire-fence-tree-03.jpeg", alt: "Finished two-bay run-in shed exterior with wood plank stalls", cap: "Run-in shed, two-bay" },
+  { img: "/images/gallery/run-in-shed-exterior-05.jpeg", alt: "Run-in shed interior with wood plank stall wall", cap: "Inside the run-in shed" },
   { img: "/images/gallery/rail-fence-pasture-01.jpeg", alt: "Dirt lane lined with rail fence on both sides", cap: "Rail fence, both sides of the drive" },
 ];
 
@@ -102,7 +103,7 @@ export default function Home() {
       </header>
 
       <section className="gf3-hero">
-        <Image src="/images/gallery/IMG_1486.jpeg" alt="White vinyl three-rail arena fence with horses" fill priority sizes="100vw" className="gf3-hero-img" />
+        <Image src="/images/gallery/field-wire-fence-13.jpeg" alt="Field wire fence line running across an open pasture" fill priority sizes="100vw" className="gf3-hero-img" />
         <div className="gf3-hero-shade" />
         <div className="gf3-hero-inner">
           <Image src="/images/logo.png" alt="Got Fences USA logo" width={118} height={118} className="gf3-hero-logo" />

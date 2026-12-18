@@ -30,8 +30,12 @@
 @media(max-width:860px){.gf3-nav,.gf3-phone-link{display:none}}
 /* hero */
 .gf3-hero{position:relative;min-height:96vh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#111}
-.gf3-hero-img{object-fit:cover;animation:gf3-kenburns 28s ease-in-out infinite alternate;will-change:transform}
-@keyframes gf3-kenburns{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,-2%)}}
+.gf3-hero-img{object-fit:cover;animation:gf3-heropan 20s linear infinite alternate;will-change:transform}
+/* Slow horizontal pan across the fence line: steady linear timing so motion is
+   visible from the first seconds (the old 28s ease-in-out barely moved early on).
+   Scale stays >=1.16 while |translateX| peaks at 3.5% (x1.22 zoom = ~4.3% visual
+   offset), well inside the ~8% edge slack, so no background ever shows. */
+@keyframes gf3-heropan{from{transform:scale(1.16) translateX(3.5%)}to{transform:scale(1.22) translateX(-3.5%)}}
 .gf3-hero-shade{position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,.55),rgba(10,9,7,.62))}
 .gf3-hero-inner{position:relative;z-index:2;padding:9.5rem 1.5rem 5.5rem;max-width:980px}
 .gf3-hero-logo{border-radius:50%;background:#fff;padding:8px;object-fit:contain;margin:0 auto 1.4rem}
