@@ -30,7 +30,8 @@
 @media(max-width:860px){.gf3-nav,.gf3-phone-link{display:none}}
 /* hero */
 .gf3-hero{position:relative;min-height:96vh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#111}
-.gf3-hero-img{object-fit:cover}
+.gf3-hero-img{object-fit:cover;animation:gf3-kenburns 28s ease-in-out infinite alternate;will-change:transform}
+@keyframes gf3-kenburns{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,-2%)}}
 .gf3-hero-shade{position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,.55),rgba(10,9,7,.62))}
 .gf3-hero-inner{position:relative;z-index:2;padding:9.5rem 1.5rem 5.5rem;max-width:980px}
 .gf3-hero-logo{border-radius:50%;background:#fff;padding:8px;object-fit:contain;margin:0 auto 1.4rem}
@@ -109,7 +110,7 @@
 /* call bar */
 .gf3-callbar{display:none}
 @media(max-width:760px){.gf3{padding-bottom:56px}.gf3-callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;box-shadow:0 -4px 16px rgba(0,0,0,.25)}.gf3-callbar a{flex:1;text-align:center;padding:1rem .5rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem}.gf3-callbar-call{background:var(--gold);color:#fff}.gf3-callbar-quote{background:#111;color:#fff}}
-@media(prefers-reduced-motion:reduce){.gf3-pill{transition:none}.gf3-pill:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.gf3-pill{transition:none}.gf3-pill:hover{transform:none}.gf3-hero-img{animation:none;transform:none}}
 /* quote form */
 .gf3-quote{background:var(--paper)}
 .gf3-quote .gf3-center{margin-inline:auto}
