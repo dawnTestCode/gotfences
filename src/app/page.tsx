@@ -71,7 +71,7 @@ const reasons = [
 
 const work = [
   { img: "/images/gallery/ramm.jpg", alt: "RAMM flex fence paddock with horses and run-in shed", cap: "Flex-rail paddock & run-in shed" },
-  { img: "/images/gallery/IMG_5335.jpeg", alt: "White vinyl rail fence paddock with horses in shade", cap: "Vinyl rail paddock" },
+  { img: "/images/gallery/run-in-shed-framing-07.jpeg", alt: "Four-rail wood fence running along a pasture", cap: "Four-rail pasture fence" },
   { img: "/images/gallery/rail-wire-fence-road-02.jpeg", alt: "Wood rail and wire fence built around a mature tree", cap: "Rail & wire, worked around the tree" },
   { img: "/images/gallery/IMG_4967.jpeg", alt: "Lighted arena with white vinyl rail fence at night", cap: "Vinyl rail arena" },
   { img: "/images/gallery/rail-wire-fence-tree-03.jpeg", alt: "Finished two-bay run-in shed exterior with wood plank stalls", cap: "Run-in shed, two-bay" },
